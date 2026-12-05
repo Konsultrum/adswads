@@ -1,0 +1,58 @@
+﻿html,body,form {padding:0px;margin:0px;font-size:12px;font-family:Arial;overflow:hidden;}
+
+.footer {position:fixed;width:100%;height:60px;bottom:0px;background:#cc0000;clear:both;}
+.footer .fmenu a {display:block;padding:5px;float:left;text-decoration:none;margin:0px 2px 0px 2px;font-size:11px;color:#ffffff;}
+.footer .fmenu a:hover {background:#666666; color:#ffffff;}
+.footer .fmenu a.sel {background:#666666; color:#ffffff;}
+.footer a.logo{background:#E94D02 url(i/beboxed1.jpg) no-repeat; display:block; width:150px; height:100%;float:right;margin:0px;padding:0px;}
+.footer a.logo:hover{background:#E94D02  url(i/beboxed.jpg) no-repeat;}
+.footer .fsubmenu{background:#666666;height:1px;padding:2px;}
+.footer .fsubmenu td a{font-size:10px;color:#ffffff;text-decoration:none;padding-right:5px; }
+.footer .fsubmenu td a:hover{text-decoration:underline;}
+.bd {overflow:hidden;}
+.ads .col{width:164px;vertical-align:top;}
+.ads p{width:150px; padding:10px 4px 10px 4px; border-bottom:dotted 1px #cccccc; text-align:justify;}
+.ads p:hover{background:#f1f1f1;}
+.ads .col h1.title{margin:0px;padding:6px;font-size:12px;color:#ffffff;background:#cc0000;line-height:1;}
+.ads .col h1.title .add{background:#444444;color:#f1f1f1;font-weight:bold;text-decoration:none;line-height:1;padding:6px 8px;margin-right:4px;}
+.ads .col h1.title .add:hover{background:#333333;color:#ffffff;}
+.ads .col div.lastupd{width:160px;margin:0px;padding:2px;font-size:11px;color:#f1f1f1;background:#666666;}
+.divPopup {width:300px;height:300px;position:absolute;background:#666666;top:0px;left:0px;color:#ffffff;padding:3px;display:none;}
+.divPopup .divPopupContent .divAdd{background:#ffffff;color:#666666;padding:5px;}
+.divPopup .divPopupContent .divSubCategory{overflow-y:scroll;overflow-x:none; padding:6px; background:#333333;height:146px;}
+.divPopup .divPopupContent .divSubCategory a{color:#ffffff; text-decoration:none; font-size:10px;display:block;padding:1px;}
+.divPopup .divPopupContent .divSubCategory a:hover{ text-decoration:underline;font-size:10px;color:#FFFF00;}
+.divPopup .divPopupContent h1.tags{font-size:14px;font-weight:normal;margin:0px;padding:5px;line-height:20px;letter-spacing:1px; color:#000000;}
+a.close {color:#ffffff;text-decoration:none;font-size:10px;}
+a.close:hover {text-decoration:underline;}
+
+/*Jscrollpane.css*/
+/* Styles specific to this particular page */
+.scroll-pane {height:400px;overflow: auto;-webkit-overflow-scrolling:touch;line-height: 1;}
+/*
+* CSS Styles that are needed by jScrollPane for it to operate correctly.
+*
+* Include this stylesheet in your site or copy and paste the styles below into your stylesheet - jScrollPane
+* may not operate correctly without them.
+*/
+.jspContainer {overflow: hidden;position: relative;height: 370px;}
+.jspPane {position: absolute;}
+.jspVerticalBar {position: absolute;top: 0;right: 0;width: 6px;height: 100%;}
+.jspHorizontalBar {position: absolute;bottom: 0;left: 0;width: 100%;height: 7px;background: #777;}
+.jspVerticalBar *,.jspHorizontalBar * {margin: 0;padding: 0;    -webkit-border-radius: 10px;-moz-border-radius: 10px;-o-border-radius: 10px;border-radius: 10px;}
+.jspCap {display: none;}
+.jspHorizontalBar .jspCap {float: left;}
+.jspTrack {background:none;position: relative;-webkit-border-radius: 10px;-moz-border-radius: 10px;-o-border-radius: 10px;border-radius: 10px;}
+.jspTrack { display: none; }
+.scroll-pane:hover .jspTrack  { display: block; }
+.jspDrag {background: #c5c5c5;position: relative;top: 0;left: 0;cursor: pointer;width: 6px;display: block;-webkit-border-radius: 10px;-moz-border-radius: 10px;-o-border-radius: 10px;border-radius: 10px;}
+.jspHorizontalBar .jspTrack,.jspHorizontalBar .jspDrag {float: left;height: 100%;}
+.jspArrow {background: #333;text-indent: -20000px;display: block;cursor: pointer;}
+.jspArrow.jspDisabled {cursor: default;background: #80808d;}
+.jspVerticalBar .jspArrow {height: 8px;}
+.jspHorizontalBar .jspArrow {width: 8px;float: left;height: 100%;}
+.jspVerticalBar .jspArrow:focus {outline: none;}
+.jspCorner {background: #eeeef4;float: left;height: 100%;}
+/* Yuk! CSS Hack for IE6 3 pixel bug :( */
+* html .jspCorner {margin: 0 -3px 0 0;}
+/*jscrollpane*/

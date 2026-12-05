@@ -1,0 +1,76 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeFile="Site.Master.vb" Inherits="Site" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title></title>
+    <link href="~/Styles/Style.css" rel="stylesheet" type="text/css" />
+    <script src="/b/Scripts/jquery-1.4.1.js" type="text/javascript"></script>
+    <script src="/b/Scripts/jscrollpane.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        $(function () {
+            bd_resize();
+            $("#bd").mousemove(function (e) {
+                $('#status').html(e.pageX + ', ' + e.pageY);
+                var w = $(window).width();
+                var sL = $("#bd #mainContent").width();
+                if (w < sL) {
+                    var moveL = sL - w;
+                    if (e.pageX > w - 100) {
+                        $("#bd #mainContent").animate({ marginLeft: "-" + moveL + "px" },1000);
+                    }
+                    else if (e.pageX < 100) {
+                        $("#bd #mainContent").animate({ marginLeft: 0 + "px" },1000);
+                    }
+                    else {
+                        $("#bd #mainContent").stop();
+                    }
+                }
+            });
+        });
+        function getRealTop(element) {
+            var position = element.offsetTop;
+            var parent = element.offsetParent;
+            while (parent != null) {
+                position += parent.offsetTop;
+                parent = parent.offsetParent
+            }
+            return position;
+        }
+        function getRealLeft(element) {
+            var position = element.offsetLeft;
+            var parent = element.offsetParent;
+            while (parent != null) {
+                position += parent.offsetLeft;
+                parent = parent.offsetParent
+            }
+            return position;
+        }
+
+        function bd_resize() {
+            $("#bd").css("width", $(window).width() + "px");
+            $("#bd").css("height", $(window).height() - 60 + "px");
+            $('.scroll-pane').css("height", $(window).height() - 100 + "px");
+            $("#bd #mainContent").css({ marginLeft: 0 + "px" });
+        }
+    </script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body onresize="bd_resize();">
+    <form runat="server">
+    <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+    <div id="bd" class="bd">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </div>
+    <div id="footer" class="footer">
+  
+
+        <a href="#" class="logo"></a>
+        
+        <span id="status"></span>
+    </div>
+
+    </form>
+</body>
+</html>
